@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catering Services | Sofra Kitchen Limited</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        Sofra <span>Kitchen</span>
+        <small>LIMITED</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="catering.html" class="active">Catering</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">SOFRA KITCHEN · CATERING SERVICES</p>
+        <h1>Make Every Occasion Special</h1>
+        <p>Quality food and professional catering for your special occasions.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">OUR CATERING SERVICES</p>
+        <h2>We Cater for Every Occasion</h2>
+
+        <div class="catering-grid">
+
+          <article class="catering-card">
+            <div class="catering-icon">💍</div>
+            <h3>Wedding Events</h3>
+            <p>Delicious meals and professional food services for wedding celebrations.</p>
+          </article>
+
+          <article class="catering-card">
+            <div class="catering-icon">🎉</div>
+            <h3>Birthday & Naming Ceremonies</h3>
+            <p>Make your celebrations memorable with our catering services.</p>
+          </article>
+
+          <article class="catering-card">
+            <div class="catering-icon">🏢</div>
+            <h3>Corporate Events</h3>
+            <p>Food services for business meetings, conferences and corporate events.</p>
+          </article>
+
+          <article class="catering-card">
+            <div class="catering-icon">🍽️</div>
+            <h3>Private Events</h3>
+            <p>Special catering arrangements for family gatherings and private occasions.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="catering-form-section">
+      <div class="container catering-layout">
+
+        <div class="catering-intro">
+          <p class="eyebrow">BOOK OUR SERVICES</p>
+          <h2>Request a Catering Service</h2>
+          <p>
+            Tell us about your event and what you need.
+            Our team will review your request and contact you.
+          </p>
+
+          <div class="catering-note">
+            <h3>Why Choose Sofra Kitchen?</h3>
+            <ul>
+              <li>Quality food preparation</li>
+              <li>Flexible catering arrangements</li>
+              <li>Professional service</li>
+              <li>Different event packages</li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="catering-form" id="cateringForm">
+
+          <h3>Event Information</h3>
+
+          <div class="form-group">
+            <label for="customerName">Full Name *</label>
+            <input type="text" id="customerName" required
+              placeholder="Enter your full name">
+          </div>
+
+          <div class="form-group">
+            <label for="customerPhone">Phone Number *</label>
+            <input type="tel" id="customerPhone" required
+              placeholder="Enter your phone number">
+          </div>
+
+          <div class="form-group">
+            <label for="customerEmail">Email Address</label>
+            <input type="email" id="customerEmail"
+              placeholder="Enter your email">
+          </div>
+
+          <div class="form-group">
+            <label for="eventType">Type of Event *</label>
+            <select id="eventType" required>
+              <option value="">Select Event Type</option>
+              <option>Wedding</option>
+              <option>Birthday</option>
+              <option>Naming Ceremony</option>
+              <option>Corporate Meeting</option>
+              <option>Conference</option>
+              <option>Private Event</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="eventDate">Event Date *</label>
+              <input type="date" id="eventDate" required>
+            </div>
+
+            <div class="form-group">
+              <label for="guestCount">Number of Guests *</label>
+              <input type="number" id="guestCount" min="1"
+                required placeholder="e.g. 100">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="eventLocation">Event Location *</label>
+            <input type="text" id="eventLocation" required
+              placeholder="Enter event location">
+          </div>
+
+          <div class="form-group">
+            <label for="branch">Preferred Branch *</label>
+            <select id="branch" required>
+              <option value="">Select Branch</option>
+              <option value="Kano">Kano</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="eventDetails">Additional Information</label>
+            <textarea id="eventDetails" rows="5"
+              placeholder="Tell us about your food preferences and requirements..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">
+            Submit Catering Request
+          </button>
+
+          <p class="form-disclaimer">
+            Your request will be connected to our booking system in the next development stage.
+          </p>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sofra Kitchen Limited.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
